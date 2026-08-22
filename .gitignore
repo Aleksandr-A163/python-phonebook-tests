@@ -1,5 +1,25 @@
+# Python
 __pycache__/
 *.py[cod]
-.coverage
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# Pytest
 .pytest_cache/
 .pytest_tmp/
+
+# Покрытие
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Системные файлы
+.DS_Store
+Thumbs.db
